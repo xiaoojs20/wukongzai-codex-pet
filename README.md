@@ -31,6 +31,8 @@ wukongzai/
 
 Only `pet.json` and `spritesheet.png` are required for installation. `validation.json` is included as a QA record.
 
+This repository is a complete Codex pet package. No build step is required.
+
 ## Codex Pet Format
 
 This pet uses the Codex pet v2 format:
@@ -69,11 +71,11 @@ Direction `000` means looking up. Direction `090` means looking toward screen-ri
 
 ## Installation
 
-Copy the pet folder into your Codex pets directory:
+Clone this repository directly into your Codex pets directory:
 
 ```bash
 mkdir -p ~/.codex/pets
-cp -R wukongzai ~/.codex/pets/wukongzai
+git clone https://github.com/xiaoojs20/wukongzai-codex-pet.git ~/.codex/pets/wukongzai
 ```
 
 The installed folder should contain:
@@ -84,6 +86,8 @@ The installed folder should contain:
 ```
 
 Restart Codex or reload pets if the app does not pick it up immediately.
+
+If you download the repository as a ZIP file instead, unzip it and rename the extracted folder to `wukongzai`, then place it at `~/.codex/pets/wukongzai`.
 
 ## Manifest
 
