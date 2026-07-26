@@ -2,17 +2,19 @@
 
 悟空仔是一个给 Codex 使用的自定义桌面宠物。它是 Q 版悟空风格的武道小伙伴，平时是黑发形态，Codex 运行任务时会进入超级赛亚人形态。
 
-This repository contains a Codex pet v2 package with standard work-state animations and 16 look-direction frames.
+Wukongzai is a chibi Goku-style Codex desktop pet. In normal movement states it keeps the black-haired form, and in the Codex `running` state it switches into a golden-haired Super Saiyan work mode.
+
+This repository contains a complete Codex pet v2 package with standard work-state animations and 16 look-direction frames.
 
 ## Preview
 
 Full v2 spritesheet preview:
 
-![Wukongzai full contact sheet](full-contact-sheet.png)
+![Goku-style Wukongzai full contact sheet](full-contact-sheet.png)
 
 Running form preview:
 
-![Wukongzai running rows preview](running-rows-preview.png)
+![Goku-style Wukongzai running rows preview](running-rows-preview.png)
 
 The pet uses a full v2 spritesheet. Running-related rows include:
 
