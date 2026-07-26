@@ -6,6 +6,8 @@ This repository contains a Codex pet v2 package with standard work-state animati
 
 ## Preview
 
+![Wukongzai running rows preview](running-rows-preview.png)
+
 The pet uses a full v2 spritesheet. Running-related rows include:
 
 - `running-right`: black-haired normal form, moving right
