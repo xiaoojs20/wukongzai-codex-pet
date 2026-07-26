@@ -6,6 +6,12 @@ This repository contains a Codex pet v2 package with standard work-state animati
 
 ## Preview
 
+Full v2 spritesheet preview:
+
+![Wukongzai full contact sheet](full-contact-sheet.png)
+
+Running form preview:
+
 ![Wukongzai running rows preview](running-rows-preview.png)
 
 The pet uses a full v2 spritesheet. Running-related rows include:
